@@ -1,0 +1,19 @@
+{
+  "name": "javascript",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Zee",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@rifaichump/aternos": "^1.6.0",
+    "aternos-unofficial-api": "^1.6.0",
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3",
+    "puppeteer": "^24.33.0"
+  }
+}
