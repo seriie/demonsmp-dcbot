@@ -1,5 +1,8 @@
 import * as Aternos from "@rifaichump/aternos"
 import aternosConfig from "../config/aternos.js"
+import puppeteer from "puppeteer";
+
+console.log("Chromium path:", puppeteer.executablePath());
 console.log(Aternos)
 
 let cookies = null
